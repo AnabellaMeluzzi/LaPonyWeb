@@ -1,0 +1,10 @@
+# --- FRONTEND (Next.js) ---
+FrontendLaPony/node_modules/
+FrontendLaPony/.next/
+FrontendLaPony/.env*.local
+
+# --- BACKEND (.NET) ---
+**/bin/
+**/obj/
+**/.vs/
+*.user
